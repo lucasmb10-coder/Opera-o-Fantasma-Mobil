@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Operação Fantasma Mobile</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#020214">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <div class="title">OPERAÇÃO FANTASMA MOBILE</div>
+      <div class="controls">
+        <button id="btnPulse" class="btn small">Start Pulse</button>
+        <select id="selTheme" class="sel"></select>
+        <button id="btnExport" class="btn small">Export</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card hud" id="profitCard">
+        <h3>💰 PROFIT</h3><div class="kpi" id="profit">R$ 0.00</div>
+      </section>
+      <section class="card hud" id="viralCard">
+        <h3>📦 VIRAL PRODUCTS</h3><div class="kpi" id="viral">0</div>
+      </section>
+      <section class="card hud" id="convCard">
+        <h3>🎯 CONVERSION</h3><div class="kpi" id="conv">0%</div>
+      </section>
+      <section class="card hud" id="perfCard">
+        <h3>⚡ PERFORMANCE</h3><div class="kpi" id="perf">0</div>
+      </section>
+
+      <section class="panel" id="productsPanel">
+        <div class="panelHeader">Viral Products <button id="btnAddProduct" class="btn tiny">+ add</button></div>
+        <div id="productsList" class="list"></div>
+      </section>
+
+      <section class="panel" id="missionsPanel">
+        <div class="panelHeader">Missions</div>
+        <div id="missionsList" class="list"></div>
+      </section>
+
+      <section class="panel" id="resultsPanel">
+        <div class="panelHeader">Results</div>
+        <div id="resultsList" class="list"></div>
+      </section>
+
+      <section class="panel" id="profilesPanel">
+        <div class="panelHeader">Profiles</div>
+        <div id="profilesList" class="list"></div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <small>Operação Fantasma Mobile • Offline-ready • Dark Neon Misto</small>
+    </footer>
+  </div>
+
+  <template id="productTpl">
+    <div class="item">
+      <div class="it_left">
+        <div class="it_title"></div>
+        <div class="it_sub"></div>
+      </div>
+      <div class="it_right"><button class="btn tiny sellBtn">link</button></div>
+    </div>
+  </template>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>
